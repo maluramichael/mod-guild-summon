@@ -3,6 +3,7 @@
 <!-- links:start -->
 [![Support me on Ko-fi](https://malura.de/assets/badge/kofi.svg)](https://malura.de/go/kofi?ref=mod-guild-summon)
 [![Check out my page](https://malura.de/assets/badge/malura.svg)](https://malura.de/go/site?ref=mod-guild-summon)
+[![Join the Discord](https://malura.de/assets/badge/discord.svg)](https://malura.de/go/discord?ref=mod-guild-summon)
 <!-- links:end -->
 
 A tiny guild convenience module for AzerothCore (WotLK 3.3.5a). One command
@@ -33,6 +34,8 @@ See [`conf/mod_guild_summon.conf.dist`](conf/mod_guild_summon.conf.dist):
 Drop the folder into the fork's `modules/` directory, re-run `cmake .` in the
 build tree (a new module directory requires a CMake re-run) and rebuild
 `worldserver`. The `.conf.dist` deploys like any other module config.
+
+Bugs, questions, ideas: come to the [Discord](https://malura.de/go/discord?ref=mod-guild-summon).
 
 ## Notes
 
